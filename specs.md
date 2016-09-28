@@ -25,6 +25,7 @@
 * Sync song between multiple devices (Band leader switches song for the whole band)
 * Exchange songs / sets with other users
   * Don't hardlink plugins, better "describe" them, so that e.g. pianoteq will be replaced by another piano for another user
+* Analyze the spectrum of plugins, give hints on how to equalize sounds. 
 
 ## User interface should 
 * be easily accessible with MIDI / Notebook Touchpad
