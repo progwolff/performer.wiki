@@ -1,6 +1,6 @@
 # Specifications
 
-What features should a live performance vst host offer?
+What features must a live performance plugin host offer?
 
 * Play Songs
   * Choose various instruments (plugins)
@@ -13,9 +13,16 @@ What features should a live performance vst host offer?
     * load presets
     * enable/disable connections
     * bypass plugins
-    * Show documents
+    * Show documents (notes, chords, lyrics, ...)
     * run system commands
   * Assign MIDI CCs to GUI components
 * Switch Songs
   * load plugins
   * switch fast (no waiting time between songs in a live performance)
+
+What features could a live performance plugin host offer?
+* Sync song between multiple devices (Band leader switches song for the whole band)
+
+User interface should 
+* be easily accessible with MIDI / Notebook Touchpad
+* need as little interaction as possible during a performance
