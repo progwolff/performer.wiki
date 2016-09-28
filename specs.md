@@ -24,7 +24,7 @@
 * Detect crashed plugins, automatically reload them
 * Sync song between multiple devices (Band leader switches song for the whole band)
 * Exchange songs / sets with other users
-  * Don't hardlink plugins, better "describe" them, so e.g. pianoteq will be replaced by another piano for another user
+  * Don't hardlink plugins, better "describe" them, so that e.g. pianoteq will be replaced by another piano for another user
 
 ## User interface should 
 * be easily accessible with MIDI / Notebook Touchpad
