@@ -21,8 +21,10 @@ What features must a live performance plugin host offer?
   * switch fast (no waiting time between songs in a live performance)
 
 What features could a live performance plugin host offer?
+* Detect crashed plugins, automatically reload them
 * Sync song between multiple devices (Band leader switches song for the whole band)
 
 User interface should 
 * be easily accessible with MIDI / Notebook Touchpad
 * need as little interaction as possible during a performance
+* be prone to unintentional interaction
